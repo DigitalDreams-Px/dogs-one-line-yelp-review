@@ -5,8 +5,10 @@ Writes a single dog-authored Yelp review to the harness output path.
 Pure Python standard library; the output is fully deterministic.
 """
 
+# Writes the dog's one-line Yelp review to entry.txt in the output dir.
 import os
 
+# The entry text below is the dog's one-line Yelp review, verbatim.
 REVIEW = (
     "The vet poked my butt and paid me off with a biscuit. "
     "Two stars \u2014 great biscuit, but I know what a bribe smells like."
